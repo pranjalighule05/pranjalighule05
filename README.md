@@ -9,40 +9,15 @@ Currently learning Java Full Stack Development and improving my problem-solving 
 
 🚀 Technical Skills
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Java · Python · C · C++ · HTML · CSS · JavaScript · PHP · PostgreSQL · Laravel · GitHub📚 Currently Learning
 - Core Java
 - Object-Oriented Programming
 - Data Structures and Algorithms
 - Java Full Stack Development
+
 📂 Featured Projects
-
 Library Management System
-
 Built using PHP, Laravel, HTML, CSS, JavaScript and PostgreSQL.
-
-View Project
 
 🎯 Career Goal
 
