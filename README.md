@@ -1,16 +1,49 @@
-## Hi there 👋
+Hi 👋, I'm Pranjali Ghule
+Aspiring Java Full Stack Developer | M.Sc. Computer Science
 
-<!--
-**pranjalighule05/pranjalighule05** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+👩‍💻 About Me
 
-Here are some ideas to get you started:
+I am a Computer Science postgraduate student passionate about software development and building real-world applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently learning Java Full Stack Development and improving my problem-solving skills.
+
+🚀 Technical Skills
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Java · Python · C · C++ · HTML · CSS · JavaScript · PHP · PostgreSQL · Laravel · GitHub📚 Currently Learning
+- Core Java
+- Object-Oriented Programming
+- Data Structures and Algorithms
+- Java Full Stack Development
+📂 Featured Projects
+
+Library Management System
+
+Built using PHP, Laravel, HTML, CSS, JavaScript and PostgreSQL.
+
+View Project
+
+🎯 Career Goal
+
+To become a skilled Java Full Stack Developer and build efficient, scalable software applications.
